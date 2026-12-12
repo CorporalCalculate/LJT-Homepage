@@ -60,19 +60,19 @@ See the [Publications]({{ '/publications/' | relative_url }}) page for the colle
 
 **2025 · arXiv · First author**
 
-Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He
+Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He
 
 ### [On the Perception Bottleneck of VLMs for Chart Understanding]({{ '/publication/perception-bottleneck-vlms-chart-understanding/' | relative_url }})
 
 **2025 · arXiv · First author**
 
-Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, and Junxian He
+Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, and Junxian He
 
 ### [On the Universal Truthfulness Hyperplane Inside LLMs]({{ '/publication/universal-truthfulness-hyperplane/' | relative_url }})
 
 **EMNLP 2024 · First author**
 
-Shiqi Chen, Yu Cheng, and Junxian He
+Junteng Liu, Shiqi Chen, Yu Cheng, and Junxian He
 
 ### [In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation]({{ '/publication/in-context-sharpness-hallucination-mitigation/' | relative_url }})
 
