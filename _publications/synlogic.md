@@ -3,7 +3,7 @@ title: "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning L
 collection: publications
 category: preprints
 permalink: /publication/synlogic/
-excerpt: "First-author publication. Published on arXiv."
+excerpt: "First-author publication. Published on arXiv. GitHub code repository available."
 date: 2025-01-01
 venue: "arXiv"
 citation: |
